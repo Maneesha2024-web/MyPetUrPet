@@ -1,8 +1,19 @@
-import { useState } from "react";
 
+import React from 'react';
+import './Header.css';
 
-const App = () => {
-  return <h1>ferwfjewhrfbhj</h1>
-}
+const Header = () => {
+  return (
+    <Header className="header">
+      <div className="logo">My pet, Your pet</div>
+      <nav className="nav">
+        <a>#Home</a>
+        <a>#About</a>
+        <a>#How it works</a>
+        <button className="contact-btn">Contact Us</button>
+      </nav>
+    </Header>
+  );
+};
 
-export default App;
+export default Header;
